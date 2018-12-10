@@ -31,7 +31,7 @@ pick adc7c21 Explain user logic better in README
 pick fd4f81b ... to be rebased
 ```
 
-Now if I reorder my commits to move line 3 to line 2, and replace "pick" with "squash" (or simply "s"), then it will "squash" the "... to be rebased" commit into the "Improve user logic" one:
+Now if we reorder our commits to move line 3 to line 2, and replace "pick" with "squash" (or simply "s"), then it will "squash" the "... to be rebased" commit into the "Improve user logic" one:
 
 ```
 pick 239d4c3 Improve user logic
@@ -52,24 +52,24 @@ Improve user logic
 ... to be rebased
 ```
 
-But in this case I probably just want to delete the second message. Save and exit, and voila:
+In this case we should just delete the second message, save and exit, and voila:
 
 ``` bash
 $ git log
 commit b87706ed594c983841857b51923e499988760d41 (HEAD -> master)
-Author: Robin Winslow <robin@robinwinslow.co.uk>
+Author: Cody Pendant <cody@example.com>
 Date:   Fri Dec 7 11:05:54 2018 +0000
 
     Explain user logic better in README
 
 commit da1e9d47073cdc3bf86d3658b2e020c7e37292c0
-Author: Robin Winslow <robin@robinwinslow.co.uk>
+Author: Cody Pendant <cody@example.com>
 Date:   Fri Dec 7 11:05:40 2018 +0000
 
     Improve user logic
 ```
 
-This process might seem complicated, but once you've done it a couple of times, you'll see that it actually doesn't take long. It probably takes me usually about 15-20 seconds.
+This process might seem complicated, but once you've done it a couple of times, you'll see that it actually doesn't take long. When you get used to it it will probably only take about 15-20 seconds.
 
 There are of course some cases where commits can't be neatly re-ordered (although fewer than you'd think). In these cases, after you perform your interactive rebase, you'll get a conflict which you'll have to resolve in the normal way. You'll quickly get a feel for which commits can be reordered and which can't, and if you think it's going to be too much trouble, just don't bother starting. Or `git rebase --abort`.
 
