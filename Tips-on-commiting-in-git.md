@@ -1,16 +1,5 @@
-I am a bit concerned with this document that it will make people feel like they *have to* spend a lot of effort tidying commits, and I do agree that this is not worth spending a lot of time on.
 
-Having said that, I do think this is a *little* blaze:
-
-> Keeping commit history clean with always valuable "feature" commits would require constant rebases with a sole purpose of having a clean history - history we will rarely look at.
-
-Clean history is definitely useful. While it's true that the vast majority of history probably won't be inspected, it's also true that people very often do inspect history. I definitely do. And I also link to commits. I tell the community in bug reports e.g. "this feature was added in this commit", or I quickly skim the commits between two dates to see what happened. Or sometimes I cherry-pick commits to quickly grab functionality from other projects. Creating neat, atomic commits that describe individual features that are added is definitely not a waste of time.
-
-So the middle ground I think it would be good to achieve with this document is to outline what would be the ideal way to create commits, but making it clear that if you find it difficult it is not a hard requirement. I *never* want PRs to be blocked because of the format of commit messages - @b-m-f please could you add something to the document to make this clear?
-
-It would certainly be helpful if all our devs would gradually learn how to quickly and efficiently manage Git commits such that it's second nature and doesn't take them much time, but this upskilling will always be a gradual process.
-
-## Tricks for keeping commits tidy
+# Tricks for keeping commits tidy
 
 Having said all that, personally, I do my best to rebase commits quite regularly. It's become so second nature that I don't think it slows me down in any significant way. A few simple tricks help.
 
