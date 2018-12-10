@@ -20,7 +20,7 @@ Let's say:
 ``` bash
 $ git add users.js
 $ git commit -m '... to be rebased'
-$ git rebase -i HEAD^^^  # Interactively rebase the last 3 commits
+$ git rebase -i HEAD~3  # Interactively rebase the last 3 commits
 ```
 
 This will open an editor with this contents:
