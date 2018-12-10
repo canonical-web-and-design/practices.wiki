@@ -7,7 +7,7 @@ It's best to make an effort to keep a clear and tidy history of commit messages 
 2. Try to avoid using `git commit --all` (or `git commit -a`) - you miss an opportunity to consider how your work could be logically encapsulated into separate commits, and you might easily include work in the commit that you didn't intend. Instead do `git commit {file1} {file2}`, or `git add {file1} {file2}` followed by `git commit`.
 3. Try out the `git add --patch` or `git add -p` command. This allows you to interactively choose specific parts of the diff to add to the next commit. For example, if you did one thing at the top of the file and another at the bottom, that achieve two different things, you can stage just the top part for the first commit, and then the bottom part for the second.
 4. Make frequent use of `git commit --amend --no-edit`. If you do new work that could simply fit into the previous commit, just do `git add {changed files}` followed by `git commit --amend --no-edit`
-5. Make frequent use of [interactive rebasing](https://git-scm.com/book/en/v2/Git-Tools-Rewriting-History#_changing_multiple) to reorder commits (thanks @tbille for this trick) - explained below:
+5. Make frequent use of [interactive rebasing](https://git-scm.com/book/en/v2/Git-Tools-Rewriting-History#_changing_multiple) to reorder commits - explained below:
 
 ### Reordering commits with interactive rebasing
 
