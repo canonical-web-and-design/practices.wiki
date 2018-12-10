@@ -1,7 +1,7 @@
 
 # Tricks for keeping commits tidy  (from [this discussion](https://github.com/canonical-webteam/practices/pull/138#discussion_r239774945))
 
-Having said all that, personally, I do my best to rebase commits quite regularly. It's become so second nature that I don't think it slows me down in any significant way. A few simple tricks help.
+Personally, I do my best to rebase commits quite regularly. It's become so second nature that I don't think it slows me down in any significant way. A few simple tricks help.
 
 1. (I think everyone does this), frequently *rebase* (don't merge) your work on top of the latest version of the branch you're basing your work off (and ultimately merging into). Do this at every opportunity, and also ideally just before the PR is merged.
 2. Try to avoid using `git commit --all` (or `git commit -a`) - you miss an opportunity to consider how your work could be logically encapsulated into separate commits, and you might easily include work in the commit that you didn't intend. Instead do `git commit {file1} {file2}`, or `git add {file1} {file2}` followed by `git commit`.
