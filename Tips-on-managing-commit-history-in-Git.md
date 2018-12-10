@@ -72,3 +72,5 @@ Date:   Fri Dec 7 11:05:40 2018 +0000
 This process might seem complicated, but once you've done it a couple of times, you'll see that it actually doesn't take long. It probably takes me usually about 15-20 seconds.
 
 There are of course some cases where commits can't be neatly re-ordered (although fewer than you'd think). In these cases, after you perform your interactive rebase, you'll get a conflict which you'll have to resolve in the normal way. You'll quickly get a feel for which commits can be reordered and which can't, and if you think it's going to be too much trouble, just don't bother starting. Or `git rebase --abort`.
+
+You can also use interactive rebasing to remove commits, or combine multiple commits into one.
