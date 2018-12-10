@@ -1,5 +1,5 @@
 
-# Tricks for keeping commits tidy
+# Tricks for keeping commits tidy (taken from https://github.com/canonical-webteam/practices/pull/138#discussion_r239774945)
 
 Having said all that, personally, I do my best to rebase commits quite regularly. It's become so second nature that I don't think it slows me down in any significant way. A few simple tricks help.
 
