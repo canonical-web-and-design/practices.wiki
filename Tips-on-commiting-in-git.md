@@ -1,7 +1,7 @@
 
-*Ported from [this discussion](https://github.com/canonical-webteam/practices/pull/138#discussion_r239774945)*
+*Ported from [a discussion in PR #138](https://github.com/canonical-webteam/practices/pull/138#discussion_r239774945).*
 
-Ideally, we should make an effort to keep a clear and tidy history of commit messages as we work. Here are a few basic tricks that may be helpful for managing your commits:
+It's best to make an effort to keep a clear and tidy history of commit messages in our feature branches. Here are a few basic tricks that may be helpful for keeping your commit history in order:
 
 1. Frequently [`rebase`](https://git-scm.com/docs/git-rebase) (don't `merge`) your work on top of the latest version of the branch you're basing your work off (and ultimately merging into). Do this at every opportunity, and also ideally just before the PR is merged.
 2. Try to avoid using `git commit --all` (or `git commit -a`) - you miss an opportunity to consider how your work could be logically encapsulated into separate commits, and you might easily include work in the commit that you didn't intend. Instead do `git commit {file1} {file2}`, or `git add {file1} {file2}` followed by `git commit`.
