@@ -1,6 +1,10 @@
 
 *Ported from [a discussion in PR #138](https://github.com/canonical-webteam/practices/pull/138#discussion_r239774945).*
 
+**This content is now presented as a blog post here: https://blog.ubuntu.com/2018/12/12/tricks-for-keeping-a-tidy-git-commit-history**
+
+---
+
 It's best to make an effort to keep a clear and tidy history of commit messages in our feature branches. Here are a few basic tricks that may be helpful for keeping your commit history in order:
 
 1. Frequently [rebase](https://git-scm.com/docs/git-rebase) (don't merge) your work on top of the latest version of the branch you're basing your work off (and ultimately merging into) - e.g. `git rebase master`. Do this at every opportunity, and also ideally just before the PR is merged.
