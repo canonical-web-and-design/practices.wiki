@@ -1,0 +1,12 @@
+## Rules
+
+- [z index values reserved for plugins](z-index-values-reserved-for-plugins)
+
+## Guides
+
+- [How to manage your Git history: Tips for keeping your commits tidy](https://blog.ubuntu.com/2018/12/12/tricks-for-keeping-a-tidy-git-commit-history)
+- [Running Discourse with Docker for local development](Running-Discourse-with-Docker-for-local-development)
+
+## Playbooks
+
+- [Docker daemon error in Jenkins jobs](/Playbook:-Docker-daemon-error-in-Jenkins-jobs)
