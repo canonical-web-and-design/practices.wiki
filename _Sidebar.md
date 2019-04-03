@@ -10,3 +10,4 @@
 ## Debugging playbooks
 
 - [Docker daemon error in Jenkins jobs](/Playbook:-Docker-daemon-error-in-Jenkins-jobs)
+- [Playbook: Clearing space on Juju web application units](/Playbook:-Clearing-space-on-Juju-web-application-units)
