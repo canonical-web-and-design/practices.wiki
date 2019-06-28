@@ -9,7 +9,7 @@
 
 Create 2 jenkins jobs:
  
-## Staging:
+## Staging
 
 - Create a [new job](https://jenkins.canonical.com/webteam/view/all/newJob).
 - The title should have this format: `deploy-to-staging.example.com`
@@ -18,7 +18,7 @@ Create 2 jenkins jobs:
 - In the settings page of the job change the repository URL with the correct one: https://github.com/canonical-web-and-design/example.com.git 
 - In the build script change the line: `export staging_domain="staging.multipass.run"` to `export staging_domain="staging.example.com"`
 
-##  Production:
+##  Production
 
 - Create a [new job](https://jenkins.canonical.com/webteam/view/all/newJob).
 - The title should have this format: `deploy-to-example.com`
