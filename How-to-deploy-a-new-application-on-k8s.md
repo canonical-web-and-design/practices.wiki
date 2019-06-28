@@ -31,6 +31,7 @@ Create 2 jenkins jobs:
 - On [this repository](https://github.com/canonical-web-and-design/deployment-configs) you need to add the configurations for the new service.
 - Locally run the script (included in the deployement project): `./create-project example.com`
 - Open a pull request with files generated.
+- If you want to add sentry you can check [here](#extra-step-add-sentry-to-your-project)
 
 # Apply the configurations
 
@@ -50,6 +51,26 @@ kubectl apply --namespace staging --filename ingresses/staging/staging-example-c
 ```
 
 - Do the same in the [production job](https://jenkins.canonical.com/webteam/job/apply-production-deployment-configs/).
+
+# [Extra step] Add sentry to your project
+
+- On our [instance of sentry](https://sentry.is.canonical.com/) create a new project that should be part of the team #web
+- The name should be on this format: `examplecom`
+- On the settings of the project get the DSN.
+- On the k8s cluster add in the secret `sentry-dsn` the key-value: `example-com: DSN` in the namespaces staging and production
+- On the deployement configurations generated previously add in the service file: `services/example-com` this configuration under the container section (see [example](https://github.com/canonical-web-and-design/deployment-configs/blob/master/services/jp-ubuntu-com.yaml)):
+
+```yaml
+         env:
+            - name: SENTRY_DSN
+              valueFrom:
+                secretKeyRef:
+                  name: sentry-dsn
+                  key: example-com
+```
+
+- Run again the jobs to apply the configuration once the pull request is merged ([staging](https://jenkins.canonical.com/webteam/job/apply-staging-deployment-configs/) and [production](https://jenkins.canonical.com/webteam/job/apply-production-deployment-configs/)). 
+
 
 # End!
 
