@@ -1,29 +1,56 @@
-#  First step
-
-## Domain name
+# Domain name
 
 - Get a domain name: `example.com` with a sub domain for staging `staging.example.com`
 - Open an rt and require:
   - to point the domain to the prod-comms k8s cluster
   - to get the tls certificates as secret with this format: `example-com-tls` in the production namespace and `staging-example-com-tls` in the staging namespace.
 
-## Jenkins
+# Jenkins
 
 Create 2 jenkins jobs:
  
-- Staging:
-  - Create a [new job](https://jenkins.canonical.com/webteam/view/all/newJob).
-  - The title should have this format: `deploy-to-staging.example.com`
-  - Copy from another staging project this one for example: `deploy-to-staging.multipass.run`
-  - Press ok
-  - In the settings page of the job change the repository URL with the correct one: https://github.com/canonical-web-and-design/example.com.git 
-  - In the build script change the line: `export staging_domain="staging.multipass.run"` to `export staging_domain="staging.example.com"`
+## Staging:
 
-- Production:
-  - Create a [new job](https://jenkins.canonical.com/webteam/view/all/newJob).
-  - The title should have this format: `deploy-to-example.com`
-  - Copy from another staging project this one for example: `deploy-to-multipass.run`
-  - Press ok
-  - In the build script change the line: `export production_domain="multipass.run"` to `export production_domain="kubeflow-news.com"`
+- Create a [new job](https://jenkins.canonical.com/webteam/view/all/newJob).
+- The title should have this format: `deploy-to-staging.example.com`
+- Copy from another staging project this one for example: `deploy-to-staging.multipass.run`
+- Press ok
+- In the settings page of the job change the repository URL with the correct one: https://github.com/canonical-web-and-design/example.com.git 
+- In the build script change the line: `export staging_domain="staging.multipass.run"` to `export staging_domain="staging.example.com"`
 
-# 
+##  Production:
+
+- Create a [new job](https://jenkins.canonical.com/webteam/view/all/newJob).
+- The title should have this format: `deploy-to-example.com`
+- Copy from another staging project this one for example: `deploy-to-multipass.run`
+- Press ok
+- In the build script change the line: `export production_domain="multipass.run"` to `export production_domain="example.com"`
+
+# k8s configurations
+
+- On [this repository](https://github.com/canonical-web-and-design/deployment-configs) you need to add the configurations for the new service.
+- Locally run the script (included in the deployement project): `./create-project example.com`
+- Open a pull request with files generated.
+
+# Apply the configurations
+
+- Once all those steps are done we need to deploy the configurations.
+- On [this staging job](https://jenkins.canonical.com/webteam/job/apply-staging-deployment-configs/) go on the configuration and add those lines to the build script:
+
+```sh
+kubectl apply --namespace staging --filename services/example-com.yaml
+kubectl apply --namespace staging --filename ingresses/staging/staging-example-com.yaml
+```
+
+- If the script goes well update the lines with this:
+
+```sh
+update_service example-com
+kubectl apply --namespace staging --filename ingresses/staging/staging-example-com.yaml
+```
+
+- Do the same in the [production job](https://jenkins.canonical.com/webteam/job/apply-production-deployment-configs/).
+
+# End!
+
+- Deploy your service with the jobs that you created!
