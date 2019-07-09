@@ -6,6 +6,7 @@
 
 - [How to manage your Git history: Tips for keeping your commits tidy](https://blog.ubuntu.com/2018/12/12/tricks-for-keeping-a-tidy-git-commit-history)
 - [Running Discourse with Docker for local development](Running-Discourse-with-Docker-for-local-development)
+- [Creating discourse based documentation sets](Creating-discourse-based-documentation-sets)
 - [Deploying a service to k8s](How-to-deploy-a-new-application-on-k8s)
 
 ## Debugging playbooks
