@@ -2,7 +2,7 @@ Our standard model for community built documentation is for the documentation pa
 
 This model is [explained in more detail here](https://canonical-web-and-design.github.io/practices/project-structure/documentation.html#community-documentation).
 
-An example of this model can be seen at https://docs.snapcraft.io.
+An example of this model can be seen at https://docs.snapcraft.io (soon to be moved to https://snapcraft.io/docs).
 
 ## Creating the Discourse topics
 
