@@ -86,7 +86,7 @@ To display the documentation on a Flask-based website, you should add [our canon
 
 You'll first need the IDs of your docs category and your index topic. You can get the ID of the category by visiting `/categories.json` - e.g. `https://discourse.example.com/categories.json` in your browser. The index topic ID is the number after the slug in the topic's URL - e.g. if the URL is `https://discourse.example.com/t/product-documentation/25` then the topic ID is 25.
 
-First, add it to `requirements.txt`, and then add the following to your `app.py` - assuming your Discourse URL is `https://discourse.example.com`, you category ID is `5` and your topic ID is `25`:
+First, add it to `requirements.txt`, and then add the following to your `app.py` - assuming your Discourse URL is `https://discourse.example.com`, you category ID is `5` and your topic ID is `25`, and you want it hosted under `/docs`:
 
 ``` python3
 from canonicalwebteam.discourse_docs import DiscourseDocs, DiscourseAPI
