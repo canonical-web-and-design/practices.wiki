@@ -52,7 +52,11 @@ kubectl apply --namespace staging --filename ingresses/staging/staging-example-c
 
 - Do the same in the [production job](https://jenkins.canonical.com/webteam/job/apply-production-deployment-configs/).
 
-# [Extra step] Add sentry to your project
+# Add the site to releases.demo.haus
+
+Submit a PR to update [releases.demo.haus](https://releases.demo.haus) with the new domain - like [this one for microstack.run](https://github.com/canonical-web-and-design/releases.demo.haus/pull/24).
+
+# Add sentry to your project
 
 - On our [instance of sentry](https://sentry.is.canonical.com/) create a new project that should be part of the team #web
 - The name should be on this format: `examplecom`
@@ -70,10 +74,6 @@ kubectl apply --namespace staging --filename ingresses/staging/staging-example-c
 ```
 
 - Run again the jobs to apply the configuration once the pull request is merged ([staging](https://jenkins.canonical.com/webteam/job/apply-staging-deployment-configs/) and [production](https://jenkins.canonical.com/webteam/job/apply-production-deployment-configs/)). 
-
-# [Extra-EXTRA step] Add sentry to your project
-
-Submit a PR to update [releases.demo.haus](https://releases.demo.haus) with the new domain - like [this one for microstack.run](https://github.com/canonical-web-and-design/releases.demo.haus/pull/24).
 
 # End!
 
