@@ -8,6 +8,7 @@
 - [Running Discourse with Docker for local development](Running-Discourse-with-Docker-for-local-development)
 - [Creating discourse based documentation pages](Creating-discourse-based-documentation-pages)
 - [Deploying a service to k8s](How-to-deploy-a-new-application-on-k8s)
+- [Renew run.demo.haus SSL certificate](Renew-run.demo.haus-SSL-certificate)
 
 ## Debugging playbooks
 
