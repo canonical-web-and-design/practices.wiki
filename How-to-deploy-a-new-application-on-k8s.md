@@ -18,6 +18,8 @@ Create 2 jenkins jobs:
 - In the settings page of the job change the repository URL with the correct one: https://github.com/canonical-web-and-design/example.com.git 
 - In the build script change the line: `export staging_domain="staging.multipass.run"` to `export staging_domain="staging.example.com"`
 
+> If the repository is **private**: go on the repository of the project on GitHub. On `Settings -> Collaborators and Teams`, add the team `Bots`. This will allow our bot on Jenkins to have read and write access on the repository.    
+
 ##  Production
 
 - Create a [new job](https://jenkins.canonical.com/webteam/view/all/newJob).
