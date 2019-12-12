@@ -35,7 +35,7 @@ Create 2 jenkins jobs:
 - It will generate a new yaml file under the `sites` folder.
 - Take a look into the configuration and make sure it is ready. If you want to make changes into the configuration [here is document](https://github.com/canonical-web-and-design/deployment-configs/blob/master/sites/README.md) about the possibles properties to use.
 - Open a pull request with files generated.
-- If you want to add sentry you can check [here](#extra-step-add-sentry-to-your-project)
+- If you want to add sentry you can check [here](#add-sentry-to-your-project)
 
 # Apply the configurations
 
@@ -58,15 +58,12 @@ Submit a PR to update [releases.demo.haus](https://releases.demo.haus) with the 
 - The name should be on this format: `examplecom`
 - On the settings of the project get the DSN.
 - On the k8s cluster add in the secret `sentry-dsn` the key-value: `example-com: DSN` in the namespaces staging and production
-- On the deployement configurations generated previously add in the service file: `services/example-com` this configuration under the container section (see [example](https://github.com/canonical-web-and-design/deployment-configs/blob/master/services/jp-ubuntu-com.yaml)):
+- On the deployment configurations generated previously add in the service file: `sites/new-site.com.yaml` this configuration (see [example](https://github.com/canonical-web-and-design/deployment-configs/blob/master/sites/canonical.com.yaml)):
 
 ```yaml
-         env:
-            - name: SENTRY_DSN
-              valueFrom:
-                secretKeyRef:
-                  name: sentry-dsn
-                  key: example-com
+env:
+  - name: SENTRY_DSN
+    value: https://aedc7a57f0bc4d22bf7c0b6d63c3e1bb@sentry.is.canonical.com//14
 ```
 
 - Run again the jobs to apply the configuration once the pull request is merged ([staging](https://jenkins.canonical.com/webteam/job/apply-staging-deployment-configs/) and [production](https://jenkins.canonical.com/webteam/job/apply-production-deployment-configs/)). 
