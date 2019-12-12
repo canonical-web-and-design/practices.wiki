@@ -43,7 +43,7 @@ Create 2 jenkins jobs:
 - On [this staging job](https://jenkins.canonical.com/webteam/job/apply-staging-deployment-configs/) go on the configuration and add those lines at the end of the build script:
 
 ```sh
-deploy new-site.com
+deploy example.com
 ```
 
 - Do the same in the [production job](https://jenkins.canonical.com/webteam/job/apply-production-deployment-configs/).
@@ -58,7 +58,7 @@ Submit a PR to update [releases.demo.haus](https://releases.demo.haus) with the 
 - The name should be on this format: `examplecom`
 - On the settings of the project get the DSN.
 - On the k8s cluster add in the secret `sentry-dsn` the key-value: `example-com: DSN` in the namespaces staging and production
-- On the deployment configurations generated previously add in the yaml file: `sites/new-site.com.yaml` the following configuration (see [example](https://github.com/canonical-web-and-design/deployment-configs/blob/master/sites/canonical.com.yaml)):
+- On the deployment configurations generated previously add in the yaml file: `sites/example.com.yaml` the following configuration (see canonical.com [example](https://github.com/canonical-web-and-design/deployment-configs/blob/master/sites/canonical.com.yaml)):
 
 ```yaml
 env:
