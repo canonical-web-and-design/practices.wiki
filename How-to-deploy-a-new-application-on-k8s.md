@@ -43,15 +43,7 @@ Create 2 jenkins jobs:
 - On [this staging job](https://jenkins.canonical.com/webteam/job/apply-staging-deployment-configs/) go on the configuration and add those lines to the build script:
 
 ```sh
-kubectl apply --namespace staging --filename services/example-com.yaml
-kubectl apply --namespace staging --filename ingresses/staging/staging-example-com.yaml
-```
-
-- If the script goes well update the lines with this:
-
-```sh
-update_service example-com
-kubectl apply --namespace staging --filename ingresses/staging/staging-example-com.yaml
+deploy new-site.com
 ```
 
 - Do the same in the [production job](https://jenkins.canonical.com/webteam/job/apply-production-deployment-configs/).
