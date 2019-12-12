@@ -40,7 +40,7 @@ Create 2 jenkins jobs:
 # Apply the configurations
 
 - Once all those steps are done we need to deploy the configurations.
-- On [this staging job](https://jenkins.canonical.com/webteam/job/apply-staging-deployment-configs/) go on the configuration and add those lines to the build script:
+- On [this staging job](https://jenkins.canonical.com/webteam/job/apply-staging-deployment-configs/) go on the configuration and add those lines at the end of the build script:
 
 ```sh
 deploy new-site.com
