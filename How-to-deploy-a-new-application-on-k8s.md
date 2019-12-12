@@ -58,7 +58,7 @@ Submit a PR to update [releases.demo.haus](https://releases.demo.haus) with the 
 - The name should be on this format: `examplecom`
 - On the settings of the project get the DSN.
 - On the k8s cluster add in the secret `sentry-dsn` the key-value: `example-com: DSN` in the namespaces staging and production
-- On the deployment configurations generated previously add in the service file: `sites/new-site.com.yaml` this configuration (see [example](https://github.com/canonical-web-and-design/deployment-configs/blob/master/sites/canonical.com.yaml)):
+- On the deployment configurations generated previously add in the yaml file: `sites/new-site.com.yaml` the following configuration (see [example](https://github.com/canonical-web-and-design/deployment-configs/blob/master/sites/canonical.com.yaml)):
 
 ```yaml
 env:
