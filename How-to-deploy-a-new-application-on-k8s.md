@@ -32,6 +32,8 @@ Create 2 jenkins jobs:
 
 - On [this repository](https://github.com/canonical-web-and-design/deployment-configs) you need to add the configurations for the new service.
 - Locally run the script (included in the deployement project): `./create-project example.com`
+- It will generate a new yaml file under the `sites` folder.
+- Take a look into the configuration and make sure it is ready. If you want to make changes into the configuration [here is document](https://github.com/canonical-web-and-design/deployment-configs/blob/master/sites/README.md) about the possibles properties to use.
 - Open a pull request with files generated.
 - If you want to add sentry you can check [here](#extra-step-add-sentry-to-your-project)
 
