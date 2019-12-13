@@ -72,9 +72,15 @@ env:
 - You will need Payload URL and a Secret. If you don't have them, the team shares them in the Lastpass account.
 - After you got the URL and Secret, go to the projects GitHub settings 
 - Set up a new webhook 
-- Add Payload URL from your credentials obtained in Lastpass
+- Fill in Payload URL and Secret from your credentials obtained in Lastpass
 - Select Content type `application/json`
 - Tick the "Just the push"
+
+# Check your deployed site
+- If your domain name is still not ready, you may need to add in your hosts file:
+`162.213.33.207 example.com staging.example.com`
+
+- Now check `staging.example.com` in a browser. You should be able to access the deployed version of the site.
 
 # End!
 
