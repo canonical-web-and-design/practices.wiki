@@ -69,8 +69,12 @@ env:
 - Run again the jobs to apply the configuration once the pull request is merged ([staging](https://jenkins.canonical.com/webteam/job/apply-staging-deployment-configs/) and [production](https://jenkins.canonical.com/webteam/job/apply-production-deployment-configs/)). 
 
 # Set Jenkins webhook
-Go to the projects GitHub settings and set up a new webhook for the push event.
-If you don't have the URL/credentials ask someone from the base-squad for them.
+- You will need Payload URL and a Secret. If you don't have them, the team shares them in the Lastpass account.
+- After you got the URL and Secret, go to the projects GitHub settings 
+- Set up a new webhook 
+- Add Payload URL from your credentials obtained in Lastpass
+- Select Content type `application/json`
+- Tick the "Just the push"
 
 # End!
 
