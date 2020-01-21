@@ -93,7 +93,7 @@ Submit a PR to update [releases.demo.haus](https://releases.demo.haus) with the 
 deploy example.com
 ```
 - Go back to the staging job and use the link displayed in the console after deployment to build the image.
-
+- Your site should be live now, check deployed site at `example.com`
 # End!
 
 - Deploy your service with the jobs that you created!
