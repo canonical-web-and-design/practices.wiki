@@ -87,7 +87,7 @@ Submit a PR to update [releases.demo.haus](https://releases.demo.haus) with the 
 # Release to production
 
 - Eventually, we will need to apply the configurations for production.
-- On [this staging job](https://jenkins.canonical.com/webteam/job/apply-staging-deployment-configs/) go on the configuration and add those lines at the end of the build script:
+- On [this production job](https://jenkins.canonical.com/webteam/job/anbox-cloud.io-production/) go on the configuration and add those lines at the end of the build script:
 
 ```sh
 deploy example.com
