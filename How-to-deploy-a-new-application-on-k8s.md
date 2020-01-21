@@ -37,21 +37,14 @@ Create 2 jenkins jobs:
 - If you want to add sentry you can check [here](#add-sentry-to-your-project)
 - Open a pull request with files generated, this changes needs to be in the master branch before applying the configurations.
 
-# Apply the configurations
+# Release to staging
 
-- Once all those steps are done we need to deploy the configurations.
+- Once all those steps are done we need to apply the configurations for staging.
 - On [this staging job](https://jenkins.canonical.com/webteam/job/apply-staging-deployment-configs/) go on the configuration and add those lines at the end of the build script:
 
 ```sh
 deploy example.com
 ```
-
-- Do the same in the [production job](https://jenkins.canonical.com/webteam/job/apply-production-deployment-configs/).
-
-# Add the site to releases.demo.haus
-
-Submit a PR to update [releases.demo.haus](https://releases.demo.haus) with the new domain - like [this one for microstack.run](https://github.com/canonical-web-and-design/releases.demo.haus/pull/24).
-
 # Add sentry to your project
 
 - On our [instance of sentry](https://sentry.is.canonical.com/) create a new project that should be part of the team #web
@@ -67,6 +60,15 @@ env:
 ```
 
 - Run again the jobs to apply the configuration once the pull request is merged ([staging](https://jenkins.canonical.com/webteam/job/apply-staging-deployment-configs/) and [production](https://jenkins.canonical.com/webteam/job/apply-production-deployment-configs/)). 
+- Do the same in the [production job](https://jenkins.canonical.com/webteam/job/apply-production-deployment-configs/).
+
+# Add the site to releases.demo.haus
+
+Submit a PR to update [releases.demo.haus](https://releases.demo.haus) with the new domain - like [this one for microstack.run](https://github.com/canonical-web-and-design/releases.demo.haus/pull/24).
+
+> If the repo is Github private, demo.haus will not work
+
+
 
 # Set Jenkins webhook
 - You will need Payload URL and a Secret. If you don't have them, the team shares them in the Lastpass account.
@@ -81,6 +83,16 @@ env:
 `162.213.33.207 example.com staging.example.com`
 
 - Now check `staging.example.com` in a browser. You should be able to access the deployed version of the site.
+
+# Release to production
+
+- Eventually, we will need to apply the configurations for production.
+- On [this staging job](https://jenkins.canonical.com/webteam/job/apply-staging-deployment-configs/) go on the configuration and add those lines at the end of the build script:
+
+```sh
+deploy example.com
+```
+- Go back to the staging job and use the link displayed in the console after deployment to build the image.
 
 # End!
 
