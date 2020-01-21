@@ -1,6 +1,6 @@
 # Domain name
 
-- Get a domain name: `example.com` with a sub domain for staging `staging.example.com`
+- - Get a domain names: `example.com` and two sub domains; `www.example.com` to redirect to the root domain and one for staging `staging.example.com`
 - Open an rt and require:
   - to point the domain to the prod-comms k8s cluster
   - to get the tls certificates as secret with this format: `example-com-tls` in the production namespace and `staging-example-com-tls` in the staging namespace.
