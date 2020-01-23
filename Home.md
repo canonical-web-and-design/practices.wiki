@@ -4,9 +4,7 @@ This wiki is for anything that could be generally helpful for the web and design
 
 This content should include guides and playbooks, and maybe some rules and specifications.
 
-## Rules
-
-- [z index values reserved for plugins](z-index-values-reserved-for-plugins)
+"z index values reserved for plugins" moved to [PR 220](https://github.com/canonical-web-and-design/practices/pull/220).
 
 ## Guides
 
