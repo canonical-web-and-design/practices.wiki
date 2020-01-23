@@ -4,6 +4,8 @@
 
 ## Guides
 
+All guides have now moved to [discourse.ubuntu.com/c/design/guides](https://discourse.ubuntu.com/c/design/guides):
+
 - [How to manage your Git history: Tips for keeping your commits tidy](https://blog.ubuntu.com/2018/12/12/tricks-for-keeping-a-tidy-git-commit-history)
 - [Running Discourse with Docker for local development](https://discourse.ubuntu.com/t/running-discourse-with-docker-for-local-development/14131)
 - [Creating discourse based documentation pages](https://discourse.ubuntu.com/t/creating-discourse-based-documentation-pages/14132)
