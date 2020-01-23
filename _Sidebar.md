@@ -5,13 +5,10 @@
 ## Guides
 
 - [How to manage your Git history: Tips for keeping your commits tidy](https://blog.ubuntu.com/2018/12/12/tricks-for-keeping-a-tidy-git-commit-history)
-- [Running Discourse with Docker for local development](Running-Discourse-with-Docker-for-local-development)
-- [Creating discourse based documentation pages](Creating-discourse-based-documentation-pages)
-- [Deploying a service to k8s](How-to-deploy-a-new-application-on-k8s)
-- [Renew run.demo.haus SSL certificate](Renew-run.demo.haus-SSL-certificate)
-
-## Debugging playbooks
-
-- [Docker daemon error in Jenkins jobs](Playbook%3A-Docker-daemon-error-in-Jenkins-jobs)
-- [Playbook: Clearing space on Juju web application units](Playbook%3A-Clearing-space-on-Juju-web-application-units)
-- [Debugging the run.demo.haus demo service](Debugging-the-run.demo.haus-demo-service)
+- [Running Discourse with Docker for local development](https://discourse.ubuntu.com/t/running-discourse-with-docker-for-local-development/14131)
+- [Creating discourse based documentation pages](https://discourse.ubuntu.com/t/creating-discourse-based-documentation-pages/14132)
+- [How to deploy a new application to k8s](https://discourse.ubuntu.com/t/how-to-deploy-a-new-application-on-k8s/14133)
+- [Renew run.demo.haus SSL certificate](https://discourse.ubuntu.com/t/renew-run-demo-haus-ssl-certificate/14134)
+- [Solving the docker daemon error in Jenkins jobs](https://discourse.ubuntu.com/t/renew-run-demo-haus-ssl-certificate/14134)
+- [Clearing space on Juju web application units](https://discourse.ubuntu.com/t/renew-run-demo-haus-ssl-certificate/14134)
+- [Debugging the run.demo.haus demo service](https://discourse.ubuntu.com/t/debugging-the-run-demo-haus-demo-service/14130)
