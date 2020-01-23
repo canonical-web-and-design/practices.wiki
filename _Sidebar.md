@@ -14,3 +14,4 @@
 
 - [Docker daemon error in Jenkins jobs](Playbook%3A-Docker-daemon-error-in-Jenkins-jobs)
 - [Playbook: Clearing space on Juju web application units](Playbook%3A-Clearing-space-on-Juju-web-application-units)
+- [Debugging the run.demo.haus demo service](Debugging-the-run.demo.haus-demo-service)
