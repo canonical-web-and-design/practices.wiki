@@ -1,6 +1,4 @@
-## Rules
-
-- [z index values reserved for plugins](z-index-values-reserved-for-plugins)
+"z index values reserved for plugins" moved to [PR 220](https://github.com/canonical-web-and-design/practices/pull/220).
 
 ## Guides
 
